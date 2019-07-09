@@ -7,6 +7,10 @@
 You can translate this wiki by the browser translation plugin .  
 If you like , you can help me with the translation work .
 
+# 注意
+Emerald安装后需要在控制面板中卸载，**否则Emerald新建的右键菜单项可能无法删除**。  
+Emerald needs to be uninstalled in the control panel after installation, **otherwise the new content menu item of Emerald may not be deleted**.
+
 # Emerald 是什么
 Emerald是用于Visual Basic 6.0制作游戏的绘图框架。封装了`GDI`，`GDI+`和`Bass`，以及一些游戏需要的功能。
 # Emerald Builder 是什么
